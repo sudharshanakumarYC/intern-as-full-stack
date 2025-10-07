@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+   body {
+        background-image: url(wallpapersden.com_new-york-city-street-photography_5456x3064.jpg);
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        font-family: 'Poppins', sans-serif;
+        color: white;
+        margin: 0;
+        padding: 0;
+   }
+
+   h1 {
+        text-align: center;
+        margin-top: 40px;
+        font-size: 42px;
+        text-shadow: 2px 2px 6px black;
+        letter-spacing: 3px;
+        animation: fadeIn 2s ease;
+   }
+
+   .one, .two, .three {
+      position: absolute;
+      top: 160px;
+      height: 350px;
+      width: 250px;
+      background-color: rgba(255, 255, 255, 0.85);
+      border-radius: 15px;
+      text-align: center;
+      padding: 20px;
+      box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+   }
+
+   .one:hover, .two:hover, .three:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 15px 25px rgba(0,0,0,0.4);
+   }
+
+   .one { left: 280px; }
+   .two { left: 41.5%; }
+   .three { right: 280px; }
+
+   .circle {
+      height: 100px;
+      width: 100px;
+      border-radius: 50%;
+      border: 2px solid black;
+      margin: 20px auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: white;
+      transition: background 0.3s ease;
+   }
+
+   .circle:hover {
+      background-color: #ffcc00;
+   }
+
+   .one p, .two p, .three p {
+      color: black;
+      font-size: 14px;
+      margin-top: 15px;
+      line-height: 1.5;
+      text-align: justify;
+   }
+
+   footer {
+      position: absolute;
+      bottom: 0;
+      width: 100%;
+      background-color: black;
+      color: white;
+      padding: 40px 0 20px;
+      text-align: center;
+      font-family: 'Poppins', sans-serif;
+      margin-top: 60px;
+   }
+
+   .footer-content {
+      max-width: 900px;
+      margin: auto;
+   }
+
+   .footer-content h3 {
+      margin-bottom: 15px;
+      font-size: 24px;
+   }
+
+   .footer-content p {
+      font-size: 14px;
+      color: #bbb;
+   }
+
+   .footer-links {
+      margin: 20px 0;
+   }
+
+   .footer-links a {
+      color: #ffcc00;
+      text-decoration: none;
+      margin: 0 10px;
+      font-size: 14px;
+   }
+
+   .footer-links a:hover {
+      text-decoration: underline;
+   }
+
+   .socials {
+      margin-top: 15px;
+   }
+
+   .socials a {
+      color: white;
+      margin: 0 10px;
+      font-size: 20px;
+      transition: color 0.3s ease;
+   }
+
+   .socials a:hover {
+      color: #ffcc00;
+   }
+
+   @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+   }
+
+</style>
+</head>
+
+<body>
+   <h1>OUR SERVICES</h1>
+
+   <div class="one">
+      <h4>HIGH PERFORMANCE</h4>
+      <div class="circle">
+         <h1 style="font-size: 40px;">⚙️</h1>
+      </div>
+      <p>We build optimized systems designed for speed and reliability. From responsive apps to efficient backend processes — every line of code we write aims for top-notch performance, ensuring smooth user experience even under heavy load.</p>
+   </div>
+
+   <div class="two">
+      <h4>FAST SUPPORT</h4>
+      <div class="circle">
+         <h1 style="font-size: 40px;">🎧</h1>
+      </div>
+      <p>Our dedicated support team works around the clock to assist clients with any issues or queries. We believe in instant communication and quick solutions — no more waiting, just fast help whenever you need it.</p>
+   </div>
+
+   <div class="three">
+      <h4>APP MARKETING</h4>
+      <div class="circle">
+         <h1 style="font-size: 40px;">📡</h1>
+      </div>
+      <p>We help your app stand out with creative marketing campaigns. From targeted ads to social media strategies, our marketing experts know how to increase visibility, engagement, and downloads effectively.</p>
+   </div>
+
+   <footer>
+      <div class="footer-content">
+         <h3>Contact Us</h3>
+         <p>Email: support@yourwebsite.com | Phone: +91 98765 43210</p>
+         <p>Address: 123 Innovation Street, Tech City, India</p>
+
+         <div class="footer-links">
+            <a href="#">Home</a> |
+            <a href="#">About</a> |
+            <a href="#">Services</a> |
+            <a href="#">Contact</a>
+         </div>
+
+         <div class="socials">
+            <a href="#">🌐</a>
+            <a href="#">📸</a>
+            <a href="#">💼</a>
+            <a href="#">🐦</a>
+         </div>
+
+         <p style="margin-top: 20px; font-size: 12px; color: gray;">© 2025 YourWebsite. All rights reserved.</p>
+      </div>
+   </footer>
+
+</body>
+</html>
